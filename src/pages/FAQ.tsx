@@ -255,7 +255,7 @@ const FAQ = () => {
     },
     {
       category: "Custom Shower Doors",
-      href: "/custom-shower-doors-las-vegas",
+      href: "/shower-doors-las-vegas",
       faqs: [
         {
           question: "How do I find custom shower doors near me in Las Vegas?",

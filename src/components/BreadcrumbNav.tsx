@@ -66,8 +66,12 @@ export const BreadcrumbNav = () => {
     const path = `/${pathnames.slice(0, index + 1).join("/")}`;
     const label = routeLabels[path] || pathnames[index].replace(/-/g, " ").replace(/\b\w/g, c => c.toUpperCase());
     const isLast = index === pathnames.length - 1;
+    // A parent segment with no page of its own (e.g. /authors) shows as plain
+    // text and stays out of the BreadcrumbList, so crawlers never get a link
+    // to a URL that 404s.
+    const hasPage = isLast || path in routeLabels;
 
-    return { path, label, isLast };
+    return { path, label, isLast, hasPage };
   });
 
   // Generate JSON-LD BreadcrumbList schema
@@ -81,7 +85,7 @@ export const BreadcrumbNav = () => {
         "name": "Home",
         "item": "https://bajaglass.com/"
       },
-      ...breadcrumbItems.map((item, index) => ({
+      ...breadcrumbItems.filter((item) => item.hasPage).map((item, index) => ({
         "@type": "ListItem",
         "position": index + 2,
         "name": item.label,
@@ -120,6 +124,8 @@ export const BreadcrumbNav = () => {
                       <BreadcrumbPage className="capitalize">
                         {item.label}
                       </BreadcrumbPage>
+                    ) : !item.hasPage ? (
+                      <span className="capitalize">{item.label}</span>
                     ) : (
                       <BreadcrumbLink asChild>
                         <Link to={item.path} className="capitalize">
