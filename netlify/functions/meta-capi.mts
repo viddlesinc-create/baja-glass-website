@@ -157,7 +157,7 @@ export default async (req: Request, context: Context) => {
       error?: { message?: string; code?: number; fbtrace_id?: string };
     };
     if (res.ok) {
-      console.log("[meta-capi]", eventName, res.status, "events_received:", json.events_received ?? 0);
+      console.log("[meta-capi]", eventName, res.status, "events_received:", json.events_received ?? 0, "node:", process.version);
     } else {
       console.error("[meta-capi]", eventName, res.status, "error:", json.error?.code, json.error?.message, json.error?.fbtrace_id);
     }
