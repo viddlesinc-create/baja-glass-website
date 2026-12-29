@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import LocationPageTemplate from "@/components/LocationPageTemplate";
+import { Helmet } from "react-helmet-async";
 
 const ShowerDoorsSummerlin = () => {
   const installationContent = (
@@ -30,7 +31,24 @@ const ShowerDoorsSummerlin = () => {
   ];
 
   return (
-    <LocationPageTemplate
+    <>
+      <Helmet>
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": citySpecificFaqs.map(faq => ({
+              "@type": "Question",
+              "name": faq.question,
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": faq.answer
+              }
+            }))
+          })}
+        </script>
+      </Helmet>
+      <LocationPageTemplate
       city="Summerlin"
       coordinates={{
         latitude: "36.1699",
@@ -78,6 +96,7 @@ const ShowerDoorsSummerlin = () => {
       additionalContent={installationContent}
       citySpecificFaqs={citySpecificFaqs}
     />
+    </>
   );
 };
 
