@@ -4,10 +4,10 @@ import { Shield, Award, Clock, Users, CheckCircle, Star } from "lucide-react";
 
 const IntroSection = () => {
   const stats = [
-    { value: "16+", label: "Years Experience", icon: Clock },
+    { value: "Since 2010", label: "Serving Las Vegas", icon: Clock },
     { value: "1,000+", label: "Projects Completed", icon: CheckCircle },
     { value: "98%", label: "Customer Satisfaction", icon: Star },
-    { value: "4.7★", label: "Google Rating", icon: Award },
+    { value: "4.8★", label: "Google Rating", icon: Award },
   ];
 
   return (
