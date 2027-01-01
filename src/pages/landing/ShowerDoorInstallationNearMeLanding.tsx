@@ -69,9 +69,9 @@ const features = [
   { icon: Shield, label: "C8 Glass & Glazing License", sub: "Nevada State Contractors Board" },
   { icon: Award, label: "Bonded & Insured", sub: "Full coverage on every install" },
   { icon: UserCheck, label: "Licensed Installer On-Site", sub: "Not a contractor — the installer" },
-  { icon: Clock, label: "Free On-Site Measure in 24h", sub: "Most days, same-week appointments" },
+  { icon: Clock, label: "Free On-Site Measure", sub: "About 2 weeks from measurement to installation" },
   { icon: MapPin, label: "Local to Las Vegas + Henderson", sub: "15-minute callbacks, not 3 weeks" },
-  { icon: Wrench, label: "One-Day Install", sub: "Standard doors finished in half a day" },
+  { icon: Wrench, label: "Lead Time: About 2 Weeks", sub: "From measurement to installation" },
   { icon: Star, label: "Las Vegas Since 2010", sub: "Licensed, bonded and insured" },
   { icon: Shield, label: "1-Year Parts & Labor Warranty", sub: "Plus lifetime hardware warranty" },
 ];
@@ -110,7 +110,7 @@ const faqs = [
   },
   {
     q: "How fast can you come measure?",
-    a: "Most on-site measurement appointments are scheduled within 24 hours of your first call. Same-week installation slots are typically available Monday through Friday."
+    a: "Contact us to schedule a free on-site measurement. Most projects take about 2 weeks from measurement to installation."
   },
   {
     q: "What areas do you serve?",
@@ -236,7 +236,7 @@ const ShowerDoorInstallationNearMeLanding = () => {
         "@id": "https://bajaglass.com/lp/shower-door-installation-near-me#service",
         name: "Shower Door Installation",
         description:
-          "Local Las Vegas shower door installation by licensed, insured installers. Free on-site measurement in 24 hours, custom fabrication, one-day install.",
+          "Local Las Vegas shower door installation by licensed, insured installers. Free on-site measurement and custom fabrication. Most projects take about 2 weeks from measurement to installation.",
         serviceType: "Shower Door Installation",
         provider: { "@type": "LocalBusiness", "@id": "https://bajaglass.com/#localbusiness" },
         areaServed: [
@@ -277,15 +277,15 @@ const ShowerDoorInstallationNearMeLanding = () => {
   return (
     <>
       <Helmet>
-        <title>Las Vegas Shower Door Installation — Free On-Site Measure in 24h | Baja Glass</title>
+        <title>Las Vegas Shower Door Installation — Free On-Site Measure | Baja Glass</title>
         <meta
           name="description"
-          content="Local Las Vegas shower door installers. Free on-site measure in 24 hours, exact written quote, one-day install. Licensed C8, bonded & insured. Call (702) 383-0779."
+          content="Local Las Vegas shower door installers. Free on-site measure. Most projects take about 2 weeks from measurement to installation. Call (702) 383-0779."
         />
         <meta name="robots" content="noindex, nofollow" />
         <link rel="canonical" href="https://bajaglass.com/lp/shower-door-installation-near-me" />
         <meta property="og:title" content="Las Vegas Shower Door Installation — Free On-Site Measure | Baja Glass" />
-        <meta property="og:description" content="Licensed local installers. Free on-site measure in 24 hours. Call (702) 383-0779." />
+        <meta property="og:description" content="Licensed Las Vegas installers. Most projects take about 2 weeks from measurement to installation. Call (702) 383-0779." />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://bajaglass.com/lp/shower-door-installation-near-me" />
         <meta property="og:image" content="https://bajaglass.com/images/custom-neo-angle-shower-enclosure.webp" />
@@ -322,7 +322,7 @@ const ShowerDoorInstallationNearMeLanding = () => {
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-white leading-tight mb-6 drop-shadow-xl">
                 Las Vegas Shower Door Installation
                 <span className="block text-white/90 mt-2 text-3xl md:text-4xl lg:text-5xl">
-                  Free On-Site Measure in 24h
+                  Free On-Site Measure
                 </span>
               </h1>
 
@@ -388,10 +388,10 @@ const ShowerDoorInstallationNearMeLanding = () => {
             </div>
             <div className="grid grid-cols-1 md:grid-cols-4 gap-6 max-w-6xl mx-auto">
               {[
-                { day: "Day 1", title: "Measure", desc: "Licensed installer visits your bathroom. Exact written quote — no ballpark, no surprises.", icon: Ruler },
-                { day: "Day 3", title: "Quote", desc: "Quote in hand. Approve it, and we order glass + lock in your install date.", icon: FileText },
-                { day: "Day 7", title: "Fabricate", desc: "Your custom glass is cut, tempered, and polished in our Las Vegas shop.", icon: Hammer },
-                { day: "Day 10", title: "Install", desc: "One half-day install. Caulked, sealed, cleaned up — fully usable that night.", icon: Wrench },
+                { day: "Step 1", title: "Measure", desc: "Licensed installer visits your bathroom. Exact written quote — no ballpark, no surprises.", icon: Ruler },
+                { day: "Step 2", title: "Quote", desc: "Quote in hand. Approve it, and we order glass + lock in your install date.", icon: FileText },
+                { day: "Step 3", title: "Fabricate", desc: "Your custom glass is cut, tempered, and polished in our Las Vegas shop.", icon: Hammer },
+                { day: "About 2 Weeks", title: "Install", desc: "Most projects take about 2 weeks from measurement to installation. One half-day install. Caulked, sealed, cleaned up — fully usable that night.", icon: Wrench },
               ].map(({ day, title, desc, icon: Icon }, i) => (
                 <div key={day} className="relative text-center">
                   <div className="bg-red-600 text-white text-xs font-bold tracking-wider uppercase px-3 py-1 rounded-full inline-block mb-4">
@@ -420,7 +420,7 @@ const ShowerDoorInstallationNearMeLanding = () => {
                 Serving Las Vegas &amp; Henderson
               </h2>
               <p className="text-muted-foreground text-lg mb-8 max-w-2xl mx-auto">
-                We install across the entire Las Vegas valley — most appointments scheduled within 24 hours of your first call.
+                We install across the entire Las Vegas valley. Most projects take about 2 weeks from measurement to installation.
               </p>
               <div className="flex flex-wrap items-center justify-center gap-2 mb-8 max-w-3xl mx-auto">
                 {[
@@ -616,7 +616,7 @@ const ShowerDoorInstallationNearMeLanding = () => {
                   Get an Exact, Written Quote — Usually Same Week
                 </h2>
                 <p className="text-white/80 text-lg leading-relaxed mb-8">
-                  Submit the form or call us directly. A licensed installer (not a salesperson) will be at your bathroom within 24 hours to measure and quote — at no cost, with no obligation.
+                  Submit the form or call us directly. A licensed installer (not a salesperson) will come to your bathroom to measure and quote — at no cost, with no obligation. Most projects take about 2 weeks from measurement to installation.
                 </p>
 
                 <div className="flex flex-wrap gap-3 mb-10">

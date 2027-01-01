@@ -177,7 +177,7 @@ const faqs = [
   },
   {
     q: "How long does installation take from quote to completion?",
-    a: "Typically 1–2 weeks. We respond to quote requests the same business day, come out for a free measurement within 2–3 days, then fabricate your custom door. Installation itself usually takes 2–4 hours."
+    a: "Most projects take about 2 weeks from measurement to installation. We respond to quote requests the same business day, come out for a free measurement, then fabricate your custom door. Installation itself usually takes 2–4 hours."
   },
   {
     q: "What warranty do you offer?",

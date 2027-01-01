@@ -123,7 +123,7 @@ const faqs = [
   },
   {
     q: "How long from measure to install?",
-    a: "Typically 10–14 business days. We measure on-site, fabricate the glass in our Las Vegas shop (5–10 days depending on glass type), and schedule installation at your convenience. Installation itself takes a single half-day for most enclosures."
+    a: "Most projects take about 2 weeks from measurement to installation. We measure on-site, fabricate the glass in our Las Vegas shop, and schedule installation at your convenience. Installation itself takes a single half-day for most enclosures."
   },
   {
     q: "Can I just text you photos for a quote?",

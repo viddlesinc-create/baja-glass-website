@@ -128,7 +128,7 @@ const timelineSteps = [
   {
     label: "Today",
     title: "Call or submit the form",
-    body: "We schedule your free in-home measurement within 48 hours."
+    body: "Contact us to schedule your free in-home measurement. Most projects take about 2 weeks from measurement to installation."
   },
   {
     label: "Week 1",
@@ -219,7 +219,7 @@ const InstallerReviews = () => installerReviews.length === 0 ? null : (
 const faqs: FAQItem[] = [
   {
     q: "How quickly can you come measure?",
-    a: "We typically schedule free in-home measurements within 48 hours of your first contact. Same-week appointments are usually available Monday through Friday."
+    a: "Contact us to schedule a free in-home measurement. Appointments are available Monday through Friday. Most projects take about 2 weeks from measurement to installation."
   },
   {
     q: "Do you charge for the measurement visit?",
@@ -326,7 +326,7 @@ const ShowerDoorInstallationLVLanding = () => {
         <title>Shower Door Installation Las Vegas — Licensed Installers | Baja Glass</title>
         <meta
           name="description"
-          content="Las Vegas shower door installation by licensed, insured installers. Free in-home measure. Same-week scheduling. Call (702) 383-0779 — local since 2010."
+          content="Las Vegas shower door installation by licensed installers. Most projects take about 2 weeks from measurement to installation. Call (702) 383-0779."
         />
         <meta name="robots" content="noindex" />
         <link rel="canonical" href="https://bajaglass.com/lp/shower-door-installation-lv" />
@@ -336,7 +336,7 @@ const ShowerDoorInstallationLVLanding = () => {
         />
         <meta
           property="og:description"
-          content="Las Vegas shower door installation by licensed, insured installers. Free in-home measure. Same-week scheduling. Call (702) 383-0779."
+          content="Licensed, insured Las Vegas shower door installers. Most projects take about 2 weeks from measurement to installation. Call (702) 383-0779."
         />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://bajaglass.com/lp/shower-door-installation-lv" />
@@ -376,7 +376,7 @@ const ShowerDoorInstallationLVLanding = () => {
             "Licensed & Insured",
             "Serving Las Vegas Since 2010",
             "First Responder Owned",
-            "Same-Week Measurement Available",
+            "Free In-Home Measurement",
           ]}
         />
 
