@@ -37,6 +37,8 @@ interface LocationPageProps {
   };
   metaDescription: string;
   additionalContent?: React.ReactNode;
+  /** Optional plain H1 that replaces the default "Shower Doors {city} NV Professional Installation". */
+  h1?: string;
   citySpecificFaqs?: Array<{
     question: string;
     answer: string;
@@ -56,7 +58,8 @@ const LocationPageTemplate = ({
   localInfo,
   metaDescription,
   additionalContent,
-  citySpecificFaqs
+  citySpecificFaqs,
+  h1
 }: LocationPageProps) => {
   const location = useLocation();
   const seoConfig = getSEOConfig(location.pathname);
@@ -111,10 +114,14 @@ const LocationPageTemplate = ({
                 Serving {city}, Nevada
               </Badge>
             <h1 className="text-3xl md:text-4xl lg:text-5xl font-serif font-bold text-white mb-6 leading-tight drop-shadow-2xl">
-              Shower Doors {city} NV{" "}
-                <span className="block bg-gradient-to-r from-white via-chrome-light to-white bg-clip-text text-transparent drop-shadow-2xl">
-                  Professional Installation
-                </span>
+              {h1 ? h1 : (
+                <>
+                  Shower Doors {city} NV{" "}
+                  <span className="block bg-gradient-to-r from-white via-chrome-light to-white bg-clip-text text-transparent drop-shadow-2xl">
+                    Professional Installation
+                  </span>
+                </>
+              )}
               </h1>
               <p className="text-lg md:text-xl text-white/95 mb-8 max-w-2xl leading-relaxed drop-shadow-lg">
                 {description}

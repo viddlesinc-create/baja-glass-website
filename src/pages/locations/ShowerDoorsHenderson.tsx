@@ -56,6 +56,7 @@ const ShowerDoorsHenderson = () => {
       </Helmet>
       <LocationPageTemplate
         city="Henderson"
+        h1="Shower Doors in Henderson, NV"
         coordinates={{
           latitude: "36.0395",
           longitude: "-114.9817"
@@ -64,17 +65,17 @@ const ShowerDoorsHenderson = () => {
         description="Custom shower doors for Henderson homes, from Green Valley to Anthem. Frameless, sliding, and semi-frameless installations and full door replacements."
         additionalContent={
           <>
-            <h2 className="text-3xl font-bold mb-6">Shower Door Installation Henderson NV</h2>
+            <h2 className="text-3xl font-bold mb-6">Shower Doors for Henderson Homes in Green Valley and Anthem</h2>
             <div className="space-y-4 text-lg text-muted-foreground">
               <p>
-                Henderson homeowners in Green Valley, Anthem, Seven Hills and Inspirada trust us with projects of all sizes. Outside Henderson, see our <Link to="/shower-doors-las-vegas" className="text-primary underline hover:text-primary/80">custom shower doors in Las Vegas</Link> page. Our expertise in fitting <strong>frameless shower doors in Henderson</strong> homes has made us the go-to choice for modern bathroom renovations. We manage the entire process, from precise laser measurement to professional installation, guaranteeing a perfect, leak-free result.
+                Henderson homeowners in Green Valley, Anthem, Seven Hills and Inspirada trust us with projects of all sizes. Outside Henderson, see our <Link to="/shower-door-installation-las-vegas" className="text-primary underline hover:text-primary/80">shower door installation in Las Vegas</Link> page. Our expertise in fitting <strong>frameless shower doors in Henderson</strong> homes has made us the go-to choice for modern bathroom renovations. We manage the entire process, from precise laser measurement to professional installation, guaranteeing a perfect, leak-free result.
               </p>
               <p>
                 Looking for <strong>glass shower doors in Henderson</strong>? We offer a complete range including frameless, semi-frameless, sliding, and custom enclosures. Our team specializes in premium installations for Green Valley, Anthem, Seven Hills, and all Henderson neighborhoods.
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold mb-6 mt-12">Henderson Shower Door Installers You Can Trust</h2>
+            <h2 className="text-3xl font-bold mb-6 mt-12">Custom Glass Shower Doors Built for Henderson Homes</h2>
             <div className="space-y-4 text-lg text-muted-foreground">
               <p>
                 Searching for <strong>shower door installers in Henderson</strong>? Our own team — never subcontractors — handles every step: free in-home consultation, laser measurement, custom fabrication from tempered glass, and precision installation. Most standard installs are finished in a single 2–4 hour visit.

@@ -378,7 +378,7 @@ const Index = () => {
             Serving the Greater Las Vegas Valley
           </h2>
           <p className="text-lg text-center text-muted-foreground mb-12 max-w-3xl mx-auto">
-            Our full range of <Link to="/shower-doors-las-vegas" onClick={() => window.scrollTo(0, 0)}>custom shower doors in Las Vegas</Link> services reaches Henderson, Summerlin, Paradise, and all surrounding communities.
+            Our full range of <Link to="/shower-doors-las-vegas" onClick={() => window.scrollTo(0, 0)}>custom shower doors in Las Vegas</Link> services reaches Henderson, Summerlin, Paradise, and all surrounding communities. For how a new door is measured and installed across the valley, see <Link to="/shower-door-installation-las-vegas" onClick={() => window.scrollTo(0, 0)}>shower door installation in Las Vegas</Link>.
           </p>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
             {[

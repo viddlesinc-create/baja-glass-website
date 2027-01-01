@@ -106,7 +106,7 @@ export const seoConfig: Record<string, SEOMeta> = {
 
   // ===== Location Pages =====
   '/shower-doors-henderson-nv': {
-    title: 'Shower Doors Henderson NV | Frameless Install & Replace',
+    title: 'Shower Doors Henderson NV | Frameless & Replacement',
     description: 'Shower doors Henderson NV — frameless installs and full replacements by Baja Glass and Mirror. Free quotes for Green Valley and Anthem. Call (702) 383-0779.',
     canonical: `${BASE_URL}/shower-doors-henderson-nv`,
     ogImage: `${BASE_URL}/images/contemporary-frameless-shower-design-2.webp`,

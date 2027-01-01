@@ -13,7 +13,7 @@ const ShowerDoorsGreenValley = () => {
       description="Expert shower door installation throughout Green Valley. Serving this established Henderson community with quality craftsmanship and attention to detail that Green Valley homeowners expect."
       additionalContent={
         <p className="text-lg text-muted-foreground">
-          Green Valley residents have access to our complete range of <Link to="/shower-doors-las-vegas" className="text-primary underline hover:text-primary/80">shower doors Las Vegas</Link> services — frameless, semi-frameless, sliding, and custom enclosures — with free in-home estimates. Most projects take about 2 weeks from measurement to installation.
+          Green Valley residents have access to our complete range of <Link to="/shower-doors-las-vegas" className="text-primary underline hover:text-primary/80">shower doors Las Vegas</Link> services — frameless, semi-frameless, sliding, and custom enclosures — with free in-home estimates. Most projects take about 2 weeks from measurement to installation. Green Valley sits in Henderson; for the valley-wide service, see <Link to="/shower-door-installation-las-vegas" className="text-primary underline hover:text-primary/80">shower door installation in Las Vegas</Link>.
         </p>
       }
       neighborhoods={[
