@@ -13,7 +13,7 @@ const ShowerDoorsEnterprise = () => {
       description="Professional shower door installation in Enterprise. From compact bathrooms to spacious master suites, we provide quality installations tailored to your space and budget."
       additionalContent={
         <p className="text-lg text-muted-foreground">
-          Enterprise homeowners have access to our full range of <Link to="/shower-doors-las-vegas" className="text-primary underline hover:text-primary/80">shower doors Las Vegas</Link> options — from frameless enclosures to steam showers — with the same local expertise and free in-home estimates.
+          Enterprise homeowners have access to our full range of <Link to="/shower-doors-las-vegas" className="text-primary underline hover:text-primary/80">shower doors Las Vegas</Link> options — from frameless enclosures to steam showers — with the same local expertise and free in-home estimates. Enterprise is one stop on our <Link to="/shower-door-installation-las-vegas" className="text-primary underline hover:text-primary/80">shower door installation in Las Vegas</Link> service.
         </p>
       }
       neighborhoods={[

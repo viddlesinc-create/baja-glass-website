@@ -13,7 +13,7 @@ const ShowerDoorsSpringValley = () => {
       description="Quality shower door installation throughout Spring Valley. Serving residential neighborhoods with reliable service, quality materials, and professional craftsmanship you can trust."
       additionalContent={
         <p className="text-lg text-muted-foreground">
-          As part of our complete range of <Link to="/shower-doors-las-vegas" className="text-primary underline hover:text-primary/80">shower doors Las Vegas</Link> services, we bring the same precision installation and quality materials to every Spring Valley neighborhood.
+          As part of our complete range of <Link to="/shower-doors-las-vegas" className="text-primary underline hover:text-primary/80">shower doors Las Vegas</Link> services, we bring the same precision installation and quality materials to every Spring Valley neighborhood. If you are comparing valley-wide options, see <Link to="/shower-door-installation-las-vegas" className="text-primary underline hover:text-primary/80">shower door installation in Las Vegas</Link>.
         </p>
       }
       neighborhoods={[

@@ -13,7 +13,7 @@ const ShowerDoorsParadise = () => {
       description="Expert shower door installation throughout Paradise. From the Las Vegas Strip area to Winchester and Paradise Valley, we deliver quality installations with professional service."
       additionalContent={
         <p className="text-lg text-muted-foreground">
-          As part of our full range of <Link to="/shower-doors-las-vegas" className="text-primary underline hover:text-primary/80">shower doors Las Vegas</Link> services, we bring the same frameless craftsmanship and precision installation to every Paradise neighborhood.
+          As part of our full range of <Link to="/shower-doors-las-vegas" className="text-primary underline hover:text-primary/80">shower doors Las Vegas</Link> services, we bring the same frameless craftsmanship and precision installation to every Paradise neighborhood. Paradise homeowners can also read about <Link to="/shower-door-installation-las-vegas" className="text-primary underline hover:text-primary/80">shower door installation in Las Vegas</Link>.
         </p>
       }
       neighborhoods={[

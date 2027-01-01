@@ -201,6 +201,15 @@ const ShowerDoorInstallationLasVegas = () => {
         </div>
       </section>
 
+      {/* Valley-wide installation summary */}
+      <section className="pt-16 bg-background">
+        <div className="container mx-auto px-4">
+          <p className="max-w-4xl mx-auto text-center text-lg text-muted-foreground">
+            Baja Glass &amp; Mirror installs custom glass shower doors across the Las Vegas Valley, including Henderson, Summerlin, Paradise, Spring Valley, Enterprise, Green Valley and Centennial Hills. Each door is measured in the home and built for that opening. Most projects take about 2 weeks from measurement to installation.
+          </p>
+        </div>
+      </section>
+
       {/* Intro Section */}
       <section className="py-16 bg-background">
         <div className="container mx-auto px-4">
