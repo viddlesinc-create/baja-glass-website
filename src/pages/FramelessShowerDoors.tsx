@@ -196,8 +196,8 @@ const FramelessShowerDoors = () => {
                 <p className="text-sm text-muted-foreground">Modern aesthetics, better sealing, increased home value</p>
               </div>
               <div className="bg-background p-4 rounded-lg text-center">
-                <h3 className="font-semibold mb-2">Fast Turnaround</h3>
-                <p className="text-sm text-muted-foreground">Most replacements completed in 2-3 weeks from measurement</p>
+                <h3 className="font-semibold mb-2">Lead Time</h3>
+                <p className="text-sm text-muted-foreground">Most projects take about 2 weeks from measurement to installation.</p>
               </div>
             </div>
             <div className="text-center">

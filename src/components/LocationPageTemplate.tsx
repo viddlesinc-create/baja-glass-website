@@ -163,8 +163,8 @@ const LocationPageTemplate = ({
             <div className="flex items-start gap-4">
               <CheckCircle className="h-6 w-6 text-accent flex-shrink-0 mt-1" />
               <div>
-                <h3 className="font-semibold mb-2">Fast Service to Your Neighborhood</h3>
-                <p className="text-muted-foreground">Quick response times and convenient scheduling for {city} residents.</p>
+                <h3 className="font-semibold mb-2">{city === "Henderson" ? "Free In-Home Measurement" : city === "Summerlin" ? "Free In-Home Estimates" : "Fast Service to Your Neighborhood"}</h3>
+                <p className="text-muted-foreground">{city === "Henderson" ? "We measure your Henderson opening in your home before the glass is cut." : city === "Summerlin" ? "We measure Summerlin openings on site before the door is quoted." : `Quick response times and convenient scheduling for ${city} residents.`}</p>
               </div>
             </div>
             <div className="flex items-start gap-4">
@@ -297,7 +297,7 @@ const LocationPageTemplate = ({
               ))}
             </div>
             <p className="text-center text-muted-foreground">
-              Fast, reliable service throughout {city} and surrounding areas. Most installations completed within a few business days.
+              {city === "Green Valley" ? "From measurement to installation, most Green Valley projects take about 2 weeks." : "Most projects take about 2 weeks from measurement to installation."}
             </p>
           </div>
         </div>

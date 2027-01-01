@@ -330,7 +330,7 @@ const WarrantyInformation = () => {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div>
                     <h4 className="font-semibold mb-2">Emergency Issues</h4>
-                    <p className="text-sm text-muted-foreground">Safety hazards or complete door failure: Same-day response</p>
+                    <p className="text-sm text-muted-foreground">Safety hazards or complete door failure: Contact us about your warranty claim.</p>
                   </div>
                   <div>
                     <h4 className="font-semibold mb-2">Standard Service</h4>
