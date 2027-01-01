@@ -36,7 +36,7 @@ export const ProcessSteps = () => {
             Simple 4-Step Process
           </h2>
           <p className="text-muted-foreground">
-            From quote to installation in as little as 2 weeks
+            Most projects take about 2 weeks from measurement to installation
           </p>
         </div>
 

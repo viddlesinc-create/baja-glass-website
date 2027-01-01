@@ -138,7 +138,7 @@ const faqs = [
   },
   {
     q: "How long does the install take?",
-    a: "From rough-in to commissioning, a full steam shower build runs about 21 days — the bulk of which is tile + waterproofing work. Our part (glass templating, fabrication, install, and generator commissioning) is the last 3–4 days of that timeline. Standalone retrofits (everything else is done) take about 5 working days."
+    a: "From rough-in to commissioning, a full steam shower build runs about 21 days — the bulk of which is tile + waterproofing work. Our part is glass templating, fabrication, install, and generator commissioning. Most projects take about 2 weeks from measurement to installation. This also applies to standalone retrofits (everything else is done)."
   },
   {
     q: "What permits are needed?",

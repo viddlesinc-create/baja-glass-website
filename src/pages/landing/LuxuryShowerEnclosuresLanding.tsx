@@ -88,7 +88,7 @@ const comparisonRows = [
 const faqs = [
   {
     q: "How long does the process take from consultation to installation?",
-    a: "Most projects run 7–14 days from initial measurement to final installation. We schedule your on-site consultation first, then fabricate your custom glass panels in our Las Vegas shop — typically 5–10 business days depending on complexity. Installation itself is completed in a single visit, usually 2–4 hours for a standard enclosure."
+    a: "Most projects take about 2 weeks from measurement to installation. We schedule your on-site consultation first, then fabricate your custom glass panels in our Las Vegas shop. Installation itself is completed in a single visit, usually 2–4 hours for a standard enclosure."
   },
   {
     q: "What glass thickness do you recommend for luxury installations?",
