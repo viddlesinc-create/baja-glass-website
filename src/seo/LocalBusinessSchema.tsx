@@ -105,7 +105,8 @@ const localBusinessData = {
     { "@type": "City", "name": "Paradise", "containedInPlace": { "@type": "State", "name": "Nevada" } },
     { "@type": "City", "name": "Spring Valley", "containedInPlace": { "@type": "State", "name": "Nevada" } },
     { "@type": "City", "name": "Enterprise", "containedInPlace": { "@type": "State", "name": "Nevada" } },
-    { "@type": "Place", "name": "Green Valley", "containedInPlace": { "@type": "City", "name": "Henderson" } }
+    { "@type": "Place", "name": "Green Valley", "containedInPlace": { "@type": "City", "name": "Henderson" } },
+    { "@type": "Place", "name": "Centennial Hills", "containedInPlace": { "@type": "City", "name": "Las Vegas" } }
   ],
   "sameAs": [
     "https://maps.apple.com/place?place-id=I3B0F0891DD44D2AD",
