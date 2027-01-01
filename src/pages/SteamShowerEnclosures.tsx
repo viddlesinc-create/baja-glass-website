@@ -37,7 +37,7 @@ const SteamShowerEnclosures = () => {
     },
     {
       question: "How are gaskets and seals maintained over time?",
-      answer: "Steam shower seals should be inspected periodically and cleaned with mild soap. We provide detailed maintenance instructions and can replace seals as needed to maintain optimal performance."
+      answer: "Steam shower seals should be inspected periodically and cleaned with mild soap. We provide detailed maintenance instructions with your installation."
     },
     {
       question: "Can you convert my existing shower into a steam shower enclosure?",

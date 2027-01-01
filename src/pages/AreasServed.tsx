@@ -57,7 +57,7 @@ const areas = [
     },
     {
       name: "Coronado Ranch",
-      description: "From frameless inline doors to corner neo‑angle layouts, we tailor enclosures to Coronado Ranch homes with clean silicone work and reliable operation. Roller, hinge, and seal replacements available.",
+      description: "From frameless inline doors to corner neo‑angle layouts, we tailor enclosures to Coronado Ranch homes with clean silicone work and reliable operation.",
       image: "/images/completed-steam-shower-enclosure-2.webp",
       alt: "Neo‑angle enclosure Coronado Ranch — precise miter and clean silicone lines",
       services: ["Custom Enclosures", "Replacement", "Frameless"]

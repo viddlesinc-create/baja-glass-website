@@ -167,7 +167,7 @@ const FAQ = () => {
         },
         {
           question: "How are gaskets and seals maintained over time?",
-          answer: "Steam shower seals should be inspected periodically and cleaned with mild soap. We provide detailed maintenance instructions and can replace seals as needed to maintain optimal performance."
+          answer: "Steam shower seals should be inspected periodically and cleaned with mild soap. We provide detailed maintenance instructions with your installation."
         },
         {
           question: "Can you convert my existing shower into a steam shower enclosure?",
@@ -211,15 +211,11 @@ const FAQ = () => {
       faqs: [
         {
           question: "Can you replace a cracked shower door?",
-          answer: "Yes! Cracked tempered glass must be replaced for safety. We provide fast replacement with matching or upgraded glass and hardware to restore your shower quickly."
+          answer: "Yes! Cracked tempered glass must be replaced for safety. We provide replacement with matching or upgraded glass and hardware."
         },
         {
           question: "How quickly can you replace broken shower glass?",
-          answer: "For emergency situations, we offer same-day or next-day service. Standard replacements are typically scheduled within 2-3 business days."
-        },
-        {
-          question: "Can you upgrade my shower door hardware?",
-          answer: "Absolutely! We replace hinges, handles, rollers, tracks, and seals with premium options. Often a full door upgrade delivers a dramatically better result than patchwork fixes."
+          answer: "Most projects take about 2 weeks from measurement to installation. Call us to talk through your timeline."
         },
         {
           question: "What causes shower doors to shatter?",
@@ -240,8 +236,8 @@ const FAQ = () => {
           answer: "Shower door installation costs in Las Vegas range from $600-$3,000+ depending on door type, glass thickness, and configuration. Frameless doors typically cost more than semi-frameless or framed options. We provide free in-home quotes with exact pricing."
         },
         {
-          question: "Do you offer same-day shower door installation near me?",
-          answer: "For urgent needs, we offer expedited scheduling when possible. Most standard installations are scheduled within 1-2 weeks from measurement to completion. Call us to discuss your timeline."
+          question: "How long does shower door installation take near me?",
+          answer: "Most projects take about 2 weeks from measurement to installation. Call us to discuss your timeline."
         },
         {
           question: "How do I find glass shower enclosure installation near me?",

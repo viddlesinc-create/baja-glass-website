@@ -429,8 +429,8 @@ const Contact = () => {
               <p className="text-muted-foreground">Tempered safety glass, pro-grade hardware, clean silicone work</p>
             </div>
             <div className="text-center">
-              <h3 className="font-semibold mb-2">Fast Turnaround</h3>
-              <p className="text-muted-foreground">Local fabrication and scheduling to fit your timeline</p>
+              <h3 className="font-semibold mb-2">Lead Time</h3>
+              <p className="text-muted-foreground">Most projects take about 2 weeks from measurement to installation</p>
             </div>
             <div className="text-center">
               <h3 className="font-semibold mb-2">In-House Installers</h3>
