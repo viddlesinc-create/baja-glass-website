@@ -39,6 +39,16 @@ interface LocationPageProps {
   additionalContent?: React.ReactNode;
   /** Optional plain H1 that replaces the default "Shower Doors {city} NV Professional Installation". */
   h1?: string;
+  /** Optional city-specific body. When set, it replaces the shared main content (hero intro,
+   *  "Why Choose", gallery, neighborhoods, local info and the shared closing copy). The hero
+   *  phone button, the service-card row, "We Also Serve Nearby Areas" and the closing
+   *  call-to-action buttons stay. */
+  body?: {
+    first: React.ReactNode;
+    sections: React.ReactNode[];
+    closingHeading: string;
+    closing: React.ReactNode;
+  };
   citySpecificFaqs?: Array<{
     question: string;
     answer: string;
@@ -59,7 +69,8 @@ const LocationPageTemplate = ({
   metaDescription,
   additionalContent,
   citySpecificFaqs,
-  h1
+  h1,
+  body
 }: LocationPageProps) => {
   const location = useLocation();
   const seoConfig = getSEOConfig(location.pathname);
@@ -123,9 +134,11 @@ const LocationPageTemplate = ({
                 </>
               )}
               </h1>
+              {body ? null : (
               <p className="text-lg md:text-xl text-white/95 mb-8 max-w-2xl leading-relaxed drop-shadow-lg">
                 {description}
               </p>
+              )}
             </div>
 
             <div className="flex flex-col sm:flex-row gap-4 text-left md:justify-center lg:justify-start lg:ml-16">
@@ -144,8 +157,19 @@ const LocationPageTemplate = ({
         </div>
       </section>
 
+      {/* City body: first section */}
+      {body && (
+        <section className="py-20 bg-background">
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl mx-auto">
+              {body.first}
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* Additional Content (City-Specific) */}
-      {additionalContent && (
+      {!body && additionalContent && (
         <section className="py-20 bg-background">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
@@ -156,6 +180,7 @@ const LocationPageTemplate = ({
       )}
 
       {/* Why Choose Us for City */}
+      {!body && (
       <section className="py-20 bg-secondary/50">
         <div className="container mx-auto px-4">
           <h2 className="text-3xl font-bold text-center mb-12">Why Choose Baja Glass in {city}?</h2>
@@ -205,6 +230,7 @@ const LocationPageTemplate = ({
           </div>
         </div>
       </section>
+      )}
 
       {/* Services */}
       <section className="py-20 bg-background">
@@ -232,7 +258,19 @@ const LocationPageTemplate = ({
         </div>
       </section>
 
+      {/* City body: middle sections */}
+      {body && body.sections.map((sectionContent, index) => (
+        <section key={index} className={index % 2 === 0 ? "py-20 bg-secondary/50" : "py-20 bg-background"}>
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl mx-auto">
+              {sectionContent}
+            </div>
+          </div>
+        </section>
+      ))}
+
       {/* Local Projects Gallery */}
+      {!body && (
       <section className="py-20 bg-secondary/50">
         <div className="container mx-auto px-4">
           <h2 className="text-3xl font-bold text-center mb-4">Recent Projects in {city}</h2>
@@ -255,6 +293,7 @@ const LocationPageTemplate = ({
           </div>
         </div>
       </section>
+      )}
 
       {/* Testimonials — rendered only when real, verified reviews exist */}
       {testimonials.length > 0 && (
@@ -291,6 +330,7 @@ const LocationPageTemplate = ({
       )}
 
       {/* Service Areas */}
+      {!body && (
       <section className="py-20 bg-secondary/50">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
@@ -309,6 +349,7 @@ const LocationPageTemplate = ({
           </div>
         </div>
       </section>
+      )}
 
       {/* Nearby Service Areas */}
       <section className="py-20 bg-background">
@@ -372,6 +413,7 @@ const LocationPageTemplate = ({
       )}
 
       {/* Local Information */}
+      {!body && (
       <section className="py-20 bg-background">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
@@ -397,17 +439,24 @@ const LocationPageTemplate = ({
           </div>
         </div>
       </section>
+      )}
 
       {/* Final CTA */}
       <section className="py-24 bg-gradient-to-br from-primary via-charcoal to-primary text-primary-foreground">
         <div className="container mx-auto px-4 text-center">
           <div className="max-w-4xl mx-auto">
             <h2 className="text-4xl md:text-5xl font-serif font-bold mb-6">
-              Ready for Your {city} Shower Door Installation?
+              {body ? body.closingHeading : `Ready for Your ${city} Shower Door Installation?`}
             </h2>
+            {body ? (
+              <div className="mb-12 leading-relaxed [&_p]:text-primary-foreground/90 [&_a]:text-primary-foreground">
+                {body.closing}
+              </div>
+            ) : (
             <p className="text-xl md:text-2xl mb-12 text-primary-foreground/90 leading-relaxed">
               Get a free quote and expert consultation from Baja Glass. Serving {city} since 2010.
             </p>
+            )}
             
             <div className="flex flex-col sm:flex-row gap-6 justify-center">
               <Button variant="hero" size="xl" asChild className="shadow-2xl">
