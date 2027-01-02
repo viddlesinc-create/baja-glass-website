@@ -131,7 +131,7 @@ export const seoConfig: Record<string, SEOMeta> = {
   },
   '/shower-doors-enterprise-nv': {
     title: 'Enterprise NV Shower Doors | Custom Frameless Glass',
-    description: 'Custom frameless shower doors installed in Enterprise NV and Southern Highlands. Modern hardware finishes, measured and fitted in one visit. Free quotes.',
+    description: 'Custom frameless shower doors for Enterprise NV and Southern Highlands. Measured in your home, with most installed in about 2 weeks. Free quotes.',
     canonical: `${BASE_URL}/shower-doors-enterprise-nv`,
     ogImage: DEFAULT_OG_IMAGE,
   },
